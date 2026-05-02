@@ -1,0 +1,44 @@
+# 🔹 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual environment
+venv/
+env/
+.venv/
+
+# 🔹 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 🔹 Data files (avoid uploading large datasets)
+data/raw/
+data/processed/
+
+# 🔹 Model files (can be large)
+models/*.pkl
+
+# 🔹 Output files
+outputs/
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 IDE settings
+.vscode/
+.idea/
+
+# 🔹 Temporary files
+*.tmp
+*.bak
+
+# 🔹 Streamlit cache
+.streamlit/
+
+# 🔹 Environment variables
+.env
